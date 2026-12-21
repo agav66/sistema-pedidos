@@ -1,0 +1,48 @@
+{
+  "productos": [
+    {
+      "id_producto": 1,
+      "nombre": "Martillo Élite de Seguridad",
+      "precio": 25000.0,
+      "stock": 7
+    },
+    {
+      "id_producto": 2,
+      "nombre": "Juego de Señales Reflectivas",
+      "precio": 45000.0,
+      "stock": 3
+    }
+  ],
+  "clientes": [
+    {
+      "id_cliente": 101,
+      "nombre": "Distribuidora El Norte",
+      "correo": "compras@elnorte.com",
+      "telefono": "3001234567"
+    }
+  ],
+  "pedidos": [
+    {
+      "id_pedido": 1,
+      "cliente_id": 101,
+      "estado": "PENDIENTE",
+      "total": 165000.0,
+      "detalles": [
+        {
+          "producto_id": 1,
+          "nombre": "Martillo Élite de Seguridad",
+          "cantidad": 3,
+          "precio_unitario": 25000.0,
+          "subtotal": 75000.0
+        },
+        {
+          "producto_id": 2,
+          "nombre": "Juego de Señales Reflectivas",
+          "cantidad": 2,
+          "precio_unitario": 45000.0,
+          "subtotal": 90000.0
+        }
+      ]
+    }
+  ]
+}
